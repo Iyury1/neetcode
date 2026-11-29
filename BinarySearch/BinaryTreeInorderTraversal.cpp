@@ -96,11 +96,11 @@ public:
             auto& [curr, visited] = s.top();
             if (!visited)
             {
+                visited = true;
                 if (curr->left)
                 {
                     s.push({curr->left, false});
                 }
-                visited = true;
             }
             else
             {
